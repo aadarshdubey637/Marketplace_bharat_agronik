@@ -84,7 +84,7 @@ const HomePage = () => {
                 </span>
               </motion.div>
 
-              <h1 className="text-5xl lg:text-6xl font-display font-bold text-dark leading-tight mb-6">
+              <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-dark leading-tight mb-6">
                 {language === 'en' ? (
                   <>Everything Your Farm Needs,{' '}<span className="text-primary">All in One Place</span></>
                 ) : (
@@ -92,22 +92,22 @@ const HomePage = () => {
                 )}
               </h1>
 
-              <p className="text-lg text-secondary mb-8 leading-relaxed">
+              <p className="text-base md:text-lg text-secondary mb-8 leading-relaxed">
                 {t('welcomeSubtitle')}
               </p>
 
-              <div className="flex flex-wrap gap-4">
+              <div className="flex flex-wrap gap-3 md:gap-4">
                 <Link
                   to="/marketplace"
-                  className="group bg-primary text-white px-8 py-4 rounded-xl font-semibold hover:bg-primary/90 transition-all hover:scale-105 flex items-center space-x-2"
+                  className="group bg-primary text-white px-6 md:px-8 py-3 md:py-4 rounded-xl font-semibold hover:bg-primary/90 transition-all hover:scale-105 flex items-center space-x-2 text-sm md:text-base"
                 >
                   <span>{language === 'en' ? 'Explore Marketplace' : 'बाज़ार देखें'}</span>
-                  <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                  <ArrowRight className="w-4 h-4 md:w-5 md:h-5 group-hover:translate-x-1 transition-transform" />
                 </Link>
 
                 <Link
                   to="/marketplace"
-                  className="bg-white text-primary px-8 py-4 rounded-xl font-semibold border-2 border-primary hover:bg-primary hover:text-white transition-all"
+                  className="bg-white text-primary px-6 md:px-8 py-3 md:py-4 rounded-xl font-semibold border-2 border-primary hover:bg-primary hover:text-white transition-all text-sm md:text-base"
                 >
                   {language === 'en' ? 'Browse Categories' : 'श्रेणियाँ देखें'}
                 </Link>
@@ -125,7 +125,7 @@ const HomePage = () => {
                 <img
                   src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800"
                   alt="Agricultural Products"
-                  className="rounded-2xl w-full h-[400px] object-cover"
+                  className="rounded-2xl w-full h-[300px] md:h-[350px] lg:h-[400px] object-cover"
                 />
               </div>
 
@@ -134,15 +134,15 @@ const HomePage = () => {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.8 }}
-                className="absolute -bottom-6 -left-6 glass rounded-2xl p-4 shadow-xl"
+                className="absolute -bottom-4 -left-4 md:-bottom-6 md:-left-6 glass rounded-2xl p-3 md:p-4 shadow-xl"
               >
-                <div className="flex items-center space-x-3">
-                  <div className="bg-primary/10 rounded-xl p-3">
-                    <Leaf className="w-6 h-6 text-primary" />
+                <div className="flex items-center space-x-2 md:space-x-3">
+                  <div className="bg-primary/10 rounded-xl p-2 md:p-3">
+                    <Leaf className="w-5 h-5 md:w-6 md:h-6 text-primary" />
                   </div>
                   <div>
-                    <p className="font-display font-bold text-2xl text-dark">100+</p>
-                    <p className="text-sm text-secondary">Products</p>
+                    <p className="font-display font-bold text-xl md:text-2xl text-dark">100+</p>
+                    <p className="text-xs md:text-sm text-secondary">Products</p>
                   </div>
                 </div>
               </motion.div>
