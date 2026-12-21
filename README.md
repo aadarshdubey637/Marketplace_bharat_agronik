@@ -17,19 +17,59 @@
 
 ---
 
-## 📸 Screenshots
+## 📸 Application Preview
 
-### Homepage
-![Homepage](https://via.placeholder.com/1200x600/14532D/FFFFFF?text=AgriMarket+Homepage)
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🏠 Homepage</h3>
+      <a href="https://agrimarket-frontend-ij94.onrender.com">
+        <img src="https://img.shields.io/badge/View-Homepage-14532D?style=for-the-badge&logo=safari&logoColor=white" alt="Homepage"/>
+      </a>
+      <p><i>Modern hero section with featured products and categories</i></p>
+    </td>
+    <td width="50%">
+      <h3>🛒 Marketplace</h3>
+      <a href="https://agrimarket-frontend-ij94.onrender.com/marketplace">
+        <img src="https://img.shields.io/badge/View-Marketplace-10B981?style=for-the-badge&logo=shopify&logoColor=white" alt="Marketplace"/>
+      </a>
+      <p><i>Browse 12 products with search and filters</i></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>📦 Shopping Cart</h3>
+      <a href="https://agrimarket-frontend-ij94.onrender.com/cart">
+        <img src="https://img.shields.io/badge/View-Cart-DCFCE7?style=for-the-badge&logo=cart&logoColor=14532D" alt="Cart"/>
+      </a>
+      <p><i>Order calculation with GST breakdown</i></p>
+    </td>
+    <td width="50%">
+      <h3>📋 Order History</h3>
+      <a href="https://agrimarket-frontend-ij94.onrender.com/orders">
+        <img src="https://img.shields.io/badge/View-Orders-D9F99D?style=for-the-badge&logo=checklist&logoColor=14532D" alt="Orders"/>
+      </a>
+      <p><i>Track all placed orders with details</i></p>
+    </td>
+  </tr>
+</table>
 
-### Marketplace
-![Marketplace](https://via.placeholder.com/1200x600/10B981/FFFFFF?text=Product+Marketplace)
+### ✨ Feature Highlights
 
-### Order History
-![Orders](https://via.placeholder.com/1200x600/DCFCE7/14532D?text=Order+History)
+| Feature | Description | Demo |
+|---------|-------------|------|
+| 🧮 **Farm Calculator** | Calculate seed requirements for your land | Available on seed products |
+| 🌐 **Bilingual** | Switch between Hindi & English | Navbar language toggle |
+| 📱 **Responsive** | Works on mobile, tablet, desktop | Try resizing browser |
+| 🔒 **Stock Validation** | Real-time inventory checks | Try ordering out-of-stock items |
 
-### Farm Calculator
-![Calculator](https://via.placeholder.com/1200x600/D9F99D/14532D?text=Farm+Calculator)
+---
+
+> **🚀 Live Demo**: [agrimarket-frontend-ij94.onrender.com](https://agrimarket-frontend-ij94.onrender.com)
+> 
+> **📚 API Docs**: [agrimarket-backend-1wer.onrender.com/docs](https://agrimarket-backend-1wer.onrender.com/docs)
+> 
+> **💡 Try it**: Browse marketplace → Add to cart → Place order → Check history!
 
 ---
 
