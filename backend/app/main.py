@@ -109,6 +109,30 @@ def health_check():
     }
 
 
+@app.get(
+    "/ping",
+    tags=["Health"],
+    summary="Keep-Alive Endpoint",
+    description="Lightweight endpoint for cron jobs to prevent cold starts"
+)
+def ping():
+    """
+    Ultra-lightweight keep-alive endpoint.
+    Use this with cron jobs to keep the service warm.
+    
+    Example cron services:
+    - cron-job.org
+    - UptimeRobot
+    - Pingdom
+    
+    Set to ping every 10-14 minutes to prevent sleep.
+    """
+    return {
+        "status": "alive",
+        "timestamp": "ok"
+    }
+
+
 if __name__ == "__main__":
     import uvicorn
     import os
