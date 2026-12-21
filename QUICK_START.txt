@@ -1,0 +1,65 @@
+═══════════════════════════════════════════════════════════
+   AGRIMARKET - QUICK START COMMANDS
+═══════════════════════════════════════════════════════════
+
+🚀 START THE APPLICATION (2 Terminals Required)
+
+TERMINAL 1 - BACKEND:
+  cd agrimarket/backend
+  python -m uvicorn app.main:app --reload
+
+TERMINAL 2 - FRONTEND:
+  cd agrimarket/frontend
+  npm run dev
+
+═══════════════════════════════════════════════════════════
+
+🌐 ACCESS THE APPLICATION:
+
+  Frontend:  http://localhost:5173
+  Backend:   http://localhost:8000
+  API Docs:  http://localhost:8000/docs
+
+═══════════════════════════════════════════════════════════
+
+🧪 TEST THE MANDATORY CASE (₹1,534):
+
+  1. Open http://localhost:5173
+  2. Click "Explore Marketplace"
+  3. Add to cart:
+     - Wheat Seeds × 2
+     - Urea Fertilizer × 1
+  4. Click cart icon (top right)
+  5. Click "View Cart & Checkout"
+  6. Click "Calculate Order" button
+
+  Expected Result:
+  ✓ Subtotal: ₹1,300
+  ✓ GST (18%): ₹234
+  ✓ Grand Total: ₹1,534
+
+═══════════════════════════════════════════════════════════
+
+🧪 RUN BACKEND TESTS:
+
+  cd agrimarket/backend
+  pytest -v
+
+  Expected: 27 tests passing ✅
+
+═══════════════════════════════════════════════════════════
+
+📚 DOCUMENTATION:
+
+  - FINAL_SUMMARY.md           (Complete overview)
+  - START_SERVERS.md            (Detailed startup)
+  - PHASE1_COMPLETION_REPORT.md (Backend details)
+  - PHASE2_COMPLETION_REPORT.md (Frontend details)
+  - backend/README.md           (Backend guide)
+  - frontend/README.md          (Frontend guide)
+
+═══════════════════════════════════════════════════════════
+
+✨ PROJECT COMPLETE - READY FOR ASSESSMENT! ✨
+
+═══════════════════════════════════════════════════════════
