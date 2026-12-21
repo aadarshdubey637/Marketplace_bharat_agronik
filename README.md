@@ -19,57 +19,55 @@
 
 ## 📸 Application Preview
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3>🏠 Homepage</h3>
-      <a href="https://agrimarket-frontend-ij94.onrender.com">
-        <img src="https://img.shields.io/badge/View-Homepage-14532D?style=for-the-badge&logo=safari&logoColor=white" alt="Homepage"/>
-      </a>
-      <p><i>Modern hero section with featured products and categories</i></p>
-    </td>
-    <td width="50%">
-      <h3>🛒 Marketplace</h3>
-      <a href="https://agrimarket-frontend-ij94.onrender.com/marketplace">
-        <img src="https://img.shields.io/badge/View-Marketplace-10B981?style=for-the-badge&logo=shopify&logoColor=white" alt="Marketplace"/>
-      </a>
-      <p><i>Browse 12 products with search and filters</i></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>📦 Shopping Cart</h3>
-      <a href="https://agrimarket-frontend-ij94.onrender.com/cart">
-        <img src="https://img.shields.io/badge/View-Cart-DCFCE7?style=for-the-badge&logo=cart&logoColor=14532D" alt="Cart"/>
-      </a>
-      <p><i>Order calculation with GST breakdown</i></p>
-    </td>
-    <td width="50%">
-      <h3>📋 Order History</h3>
-      <a href="https://agrimarket-frontend-ij94.onrender.com/orders">
-        <img src="https://img.shields.io/badge/View-Orders-D9F99D?style=for-the-badge&logo=checklist&logoColor=14532D" alt="Orders"/>
-      </a>
-      <p><i>Track all placed orders with details</i></p>
-    </td>
-  </tr>
-</table>
+### 🏠 Homepage
+![AgriMarket Homepage](https://api.apiflash.com/v1/urltoimage?access_key=placeholder&url=https://agrimarket-frontend-ij94.onrender.com&width=1200&height=600&format=png&fresh=true)
+*Modern hero section, featured products, and category navigation*
 
-### ✨ Feature Highlights
+### 🛒 Marketplace - Product Listing
+![Product Marketplace](https://api.apiflash.com/v1/urltoimage?access_key=placeholder&url=https://agrimarket-frontend-ij94.onrender.com/marketplace&width=1200&height=600&format=png&fresh=true)
+*Browse 12 agricultural products with smart search and category filters*
 
-| Feature | Description | Demo |
-|---------|-------------|------|
-| 🧮 **Farm Calculator** | Calculate seed requirements for your land | Available on seed products |
-| 🌐 **Bilingual** | Switch between Hindi & English | Navbar language toggle |
-| 📱 **Responsive** | Works on mobile, tablet, desktop | Try resizing browser |
-| 🔒 **Stock Validation** | Real-time inventory checks | Try ordering out-of-stock items |
+### 📦 Shopping Cart & Order Summary
+![Shopping Cart](https://api.apiflash.com/v1/urltoimage?access_key=placeholder&url=https://agrimarket-frontend-ij94.onrender.com/cart&width=1200&height=600&format=png&fresh=true)
+*Review cart items with automatic GST calculation (18%) and seller grouping*
+
+### 📋 Order History
+![Order History](https://api.apiflash.com/v1/urltoimage?access_key=placeholder&url=https://agrimarket-frontend-ij94.onrender.com/orders&width=1200&height=600&format=png&fresh=true)
+*Track all placed orders with complete details and timestamps*
+
+<details>
+<summary>🌐 More Features (Click to expand)</summary>
+
+### 🧮 Farm Calculator
+*Calculate seed requirements based on land area - opens as modal on seed products*
+
+![Farm Calculator Demo](https://img.shields.io/badge/Feature-Farm_Calculator-10B981?style=for-the-badge)
+
+### 🌐 Bilingual Support (Hindi/English)
+*One-click language toggle in navbar - all UI elements translated*
+
+![Language Toggle](https://img.shields.io/badge/Languages-Hindi_%7C_English-14532D?style=for-the-badge)
+
+</details>
 
 ---
 
-> **🚀 Live Demo**: [agrimarket-frontend-ij94.onrender.com](https://agrimarket-frontend-ij94.onrender.com)
-> 
-> **📚 API Docs**: [agrimarket-backend-1wer.onrender.com/docs](https://agrimarket-backend-1wer.onrender.com/docs)
-> 
-> **💡 Try it**: Browse marketplace → Add to cart → Place order → Check history!
+### ✨ Try It Live
+
+<div align="center">
+
+| 🎯 Feature | 🔗 Live URL | 📝 Description |
+|------------|------------|----------------|
+| **Homepage** | [Visit →](https://agrimarket-frontend-ij94.onrender.com) | Hero section with featured products |
+| **Marketplace** | [Browse →](https://agrimarket-frontend-ij94.onrender.com/marketplace) | 12 products with real-time search |
+| **Shopping Cart** | [View Cart →](https://agrimarket-frontend-ij94.onrender.com/cart) | GST calculation & order preview |
+| **Order History** | [My Orders →](https://agrimarket-frontend-ij94.onrender.com/orders) | Track placed orders |
+| **API Docs** | [Swagger UI →](https://agrimarket-backend-1wer.onrender.com/docs) | Interactive API documentation |
+
+**💡 Quick Test Flow**: 
+1. Browse Marketplace → 2. Add Products → 3. View Cart → 4. Place Order → 5. Check History
+
+</div>
 
 ---
 
